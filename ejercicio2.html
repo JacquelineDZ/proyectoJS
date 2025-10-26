@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2: Cambiar color de varios elementos</title>
+    <style>
+        body{
+            background-color: #e3eaff;
+        }
+        h1 {
+            text-align: center;
+            margin: 5%;
+        }
+        p{
+            text-align: center;
+            line-height: 1.5;
+            padding: 5px;
+            margin: 30px 100px;
+        }
+    </style>
+
+    <script>
+        function cambiarColor(){
+           const elementos=document.getElementsByClassName('nota');
+           for(var i=0; i<elementos.length; i++){
+            elementos[i].style.color="#156cc5";
+
+           }
+        }
+    </script>
+</head>
+<body>
+    <h1>La Cenicienta</h1>
+    <p class="nota">La versión de Cenicienta que popularizó Charles Perrault (1697) con el hada madrina, la calabaza y el zapato de cristal, fue una versión suavizada. La versión europea más antigua y cruda que se conoce es la italiana, titulada "La Gata Cenicienta" (La Gatta Cenerentola), publicada póstumamente por Giambattista Basile en 1634. En esta versión, la Cenicienta (llamada Zezolla) es alentada por su nodriza a asesinar a su madrastra para casar a su padre con la propia nodriza. Una vez logrado el crimen, la nodriza se convierte en la nueva madrastra, trayendo a sus propias seis hijas malvadas, condenando a Zezolla a una vida de servidumbre.</p>
+    <p class="nota">Otra famosa adaptación europea es la alemana, "Aschenputtel" (Cenicienta), de los Hermanos Grimm (1812). Esta versión es conocida por su brutalidad y su castigo explícito a las hermanastras. Para hacer que el zapato de oro les calzara, una de las hermanastras, por orden de su madre, se corta el dedo gordo del pie, y la otra se corta el talón. En ambos casos, el príncipe es alertado del engaño por dos palomas que le señalan la sangre que brota del zapato. Finalmente, en la boda de Cenicienta, las palomas atacan a las hermanastras y les sacan los ojos, castigándolas por su maldad y dejándolas ciegas para el resto de sus días.</p>
+    <p class="nota">El famoso y distintivo elemento de la "zapatilla de cristal" que conocemos en la versión de Disney (y Perrault) puede ser el resultado de un error de traducción. La teoría más aceptada entre los folcloristas es que en la versión original de Perrault, el zapato era de piel de ardilla gris (pantoufle de vair). Sin embargo, la palabra francesa vair (piel gris) era muy similar fonéticamente a la palabra verre (vidrio o cristal). Un traductor posterior, o el propio Perrault, pudo haber confundido las palabras, transformando una zapatilla de cuero o piel delicada en el icónico y mágico zapatito de cristal que ha perdurado hasta hoy.</p>
+    <input type="button" value="cambiar color" onclick="cambiarColor()">
+</body>
+</html>

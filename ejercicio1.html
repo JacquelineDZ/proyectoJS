@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1: Cambiar el texto de un encabezado</title>
+    <style>
+        body{
+            background-color: #f9eade;
+        }
+        h2{
+            text-align: center;
+            margin-top: 20%;
+            font-size: 50px;
+        }
+    </style>
+    <script>
+        
+    function cambiarTitulo(){
+            document.getElementById('titulo').innerHTML="No tengas miedo de fallar, ten miedo de no intentarlo.";
+        }
+    </script>
+</head>
+<body>
+    <h2 id="titulo">"Pagina Original"</h2>
+    <input type="button" value="Cambiar Titulo" onclick="cambiarTitulo()">
+    
+</body>
+</html>

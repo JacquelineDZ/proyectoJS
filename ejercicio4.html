@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ejercicio 4: Cambiar el fondo de varias secciones</title>
+
+    <script>
+        function cambiarFondo() {
+            const zonas = document.querySelectorAll("section");
+            zonas.forEach(sec => {
+                sec.style.backgroundColor = "#e9ddff"; 
+            });
+        }
+        
+    </script>
+</head>
+<body>
+     <section>Sección 1</section>
+    <section>Sección 2</section>
+    <section>Sección 3</section>
+    <input type="button" value="cambiarFondo" onclick="cambiarFondo()">
+    
+</body>
+</html>

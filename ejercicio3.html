@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3: Mostrar y ocultar una imagen</title>
+    <style>
+        #imagen {
+            display: block;
+            margin: 0 auto;
+            width: 350px;
+        }
+        body{
+            background-color: #f4d5c6;
+        }
+    </style>
+
+    <script>
+        function mostrarOcultar() {
+            const img = document.querySelector("#imagen");
+            if (img.style.display === "none") {
+                img.style.display = "block";
+            } else {
+                img.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+    <img src="images/mostrar.jpg" alt="" id="imagen">
+    <br><br>
+    <button onclick="mostrarOcultar()">Mostrar / Ocultar </button>
+</body>
+</html>
